@@ -3,22 +3,22 @@
 <head>
   <script>try{var saved=localStorage.getItem('mth-theme');var sys=(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';document.documentElement.setAttribute('data-theme', saved || sys);}catch(e){}try{if(sessionStorage.getItem('mth-booted'))document.documentElement.classList.add('pl-skip');}catch(e){}</script>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cg+c+ELIvVoZaVBjdx8fzjk0X4bt/DatKT0AxGbUZt0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Cg+c+ELIvVoZaVBjdx8fzjk0X4bt/DatKT0AxGbUZt0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self'; object-src 'none';" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Payra — Autonomous Delivery Hexacopter · Md. Tasneemul Hassan</title>
-  <meta name="description" content="Case study: Payra, a non-landing delivery hexacopter for Dhaka built on Pixhawk/PX4 and ROS2, with an ESP32 smart delivery box using IMU-driven fan stabilisation." />
-  <link rel="canonical" href="https://www.bueec.com/payra.html" />
+  <title>Payra, the delivery drone that never lands · Md. Tasneemul Hassan</title>
+  <meta name="description" content="How our final-year drone finds a marker, hovers and lowers a box on a rope, what we tested, and what the simulation can't tell us." />
+  <link rel="canonical" href="https://th12mugdho.github.io/website/payra.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Payra — Autonomous Delivery Hexacopter" />
-  <meta property="og:description" content="A non-landing delivery hexacopter for Dhaka on Pixhawk/PX4 + ROS2, validated in Gazebo SITL." />
-  <meta property="og:image" content="https://www.bueec.com/images/profile.png" />
-  <meta property="og:url" content="https://www.bueec.com/payra.html" />
+  <meta property="og:title" content="Payra, the delivery drone that never lands" />
+  <meta property="og:description" content="It finds a marker, hovers and lowers a box on a rope. What we tested and what failed." />
+  <meta property="og:image" content="https://th12mugdho.github.io/website/images/share.png" />
+  <meta property="og:url" content="https://th12mugdho.github.io/website/payra.html" />
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261127d">
-  <script src="vt.js?v=20261127d"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Anek+Bangla:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261204l">
+  <script src="vt.js?v=20261204l"></script>
 </head>
 <body class="case-page">
 
@@ -39,36 +39,65 @@
 <main id="main">
 
   <section class="case-hero">
-    <div class="wrap">
-      <span class="sec-tag reveal">Case study · Final Year Design Project</span>
-      <h1 class="reveal">Payra</h1>
-      <p class="case-lede reveal">An autonomous hexacopter that delivers food and medicine in Dhaka <em>without landing</em>. It lowers a self-stabilising delivery box instead of touching down in crowded streets.</p>
-      <div class="case-status mono reveal">
-        <span><i class="led led-sim"></i>Validated in Gazebo / PX4 SITL</span>
-        <span><i class="led led-build"></i>Hardware assembly in progress</span>
-        <span><i class="led led-course"></i>Five-member team · BRAC University</span>
+    <div class="wrap case-hero-grid">
+      <div>
+        <span class="sec-tag reveal">Case study · Final Year Design Project</span>
+        <h1 class="reveal">Payra <span lang="bn">পায়রা</span></h1>
+        <p class="case-lede reveal">A drone that delivers food and medicine in Dhaka <em>without landing</em>. It hovers above you and lowers the box on a rope. Payra is Bangla for pigeon.</p>
+        <div class="case-status mono reveal">
+          <span><i class="led led-sim"></i>Tested in simulation</span>
+          <span><i class="led led-build"></i>Hardware in progress</span>
+          <span><i class="led led-course"></i>Five-member team</span>
+        </div>
+        <p class="case-cta reveal"><a class="btn btn-primary" href="https://github.com/Th12mugdho/Payra-Simulation" target="_blank" rel="noopener">Code on GitHub ↗</a> <a class="btn btn-ghost" href="https://github.com/Th12mugdho/Payra-Simulation/blob/main/docs/report/Payra_Design_Report.pdf" target="_blank" rel="noopener">Report ↗</a> <a class="btn btn-ghost" href="https://github.com/Th12mugdho/Payra-Simulation/blob/main/docs/report/Payra_Poster.pdf" target="_blank" rel="noopener">Poster ↗</a></p>
       </div>
+      <img class="case-cad reveal" src="images/payra-cad-drone-b.webp" width="640" height="460" alt="3D model of the six-rotor drone with the delivery box hanging underneath">
     </div>
   </section>
 
   <section class="case-section">
     <div class="wrap case-grid">
-      <div class="section-head reveal"><div><span class="sec-tag">01</span><h2>Problem</h2></div></div>
+      <div class="section-head reveal"><div><h2>Problem</h2></div></div>
       <div class="case-body reveal">
-        <p>Last-mile food and medicine delivery in Dhaka is slowed by traffic congestion and limited road access in dense neighbourhoods. Drones can skip the traffic, but landing one in a crowded street is often unsafe or simply impossible.</p>
-        <p>Payra explores a <b>non-landing</b> delivery model: the drone holds position overhead and lowers the payload in a smart delivery box, so it never has to touch down.</p>
+        <p>Traffic slows down food and medicine deliveries in Dhaka. A drone can skip the traffic, but crowded streets and rooftops rarely have a clear place to land. So <b>ours doesn't land</b>.</p>
+        <p>There are five of us. The others work on the 3D design, the marker detection, the power and circuits, and the flight control. <b>I work on the simulation</b>: the world the drone flies in, and how a box behaves on a moving rope.</p>
       </div>
     </div>
   </section>
 
   <section class="case-section">
     <div class="wrap">
-      <div class="section-head reveal"><div><span class="sec-tag">02</span><h2>System architecture</h2></div></div>
+      <div class="section-head reveal"><div><h2>One delivery</h2></div></div>
+      <ol class="step-grid">
+        <li class="glass reveal"><img src="images/payra-takeoff.webp" width="447" height="447" loading="lazy" alt="The drone lifting off beside a road"><div><b>It takes off</b><p>The box is held tight under the frame.</p></div></li>
+        <li class="glass reveal"><img src="images/payra-marker.webp" width="560" height="560" loading="lazy" alt="The downward camera with a green outline drawn around the marker"><div><b>It finds the marker</b><p>A printed square tells it where you are.</p></div></li>
+        <li class="glass reveal"><img src="images/payra-lower.webp" width="548" height="548" loading="lazy" alt="The box touching the marker at the end of its rope"><div><b>It lowers the box</b><p>The drone stays up. Only the rope comes down.</p></div></li>
+        <li class="glass reveal"><img src="images/payra-reel.webp" width="450" height="450" loading="lazy" alt="The rope being pulled back up"><div><b>It winds the rope in</b><p>Then it flies home.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="section-head reveal"><div><h2>Watch it fly</h2></div></div>
+      <figure class="glass case-video reveal">
+        <a class="pf-video" href="https://youtu.be/VV3mfUrWGZs" data-yt="VV3mfUrWGZs" data-yt-title="Payra simulation video" target="_blank" rel="noopener">
+          <img src="images/payra-video.webp" width="1168" height="548" loading="lazy" alt="Two views of the simulation side by side: the drone in the park, and what its downward camera sees">
+          <span class="pf-play mono"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg>Play the simulation · 5 min</span>
+        </a>
+        <figcaption class="mono">The marker is found at 1:12, the box goes down at 1:48, and the wind test starts at 3:44.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-section">
+    <div class="wrap">
+      <div class="section-head reveal"><div><h2>How it works</h2></div></div>
       <figure class="glass diagram-figure reveal">
         <div class="diagram-scroll">
           <svg class="diagram" viewBox="0 0 880 420" role="img" aria-labelledby="dgTitle dgDesc">
             <title id="dgTitle">Payra system architecture</title>
-            <desc id="dgDesc">Mission logic running as ROS2 nodes sends mission commands to a Pixhawk flight controller running PX4, which drives the six-rotor hexacopter airframe. The airframe lowers a smart delivery box without landing. Inside the box, an IMU feeds an ESP32 controller that drives stabilising fans. The whole system is validated in Gazebo using PX4 software-in-the-loop over ROS2 with a URDF/xacro airframe model.</desc>
+            <desc id="dgDesc">A downward camera finds the marker and sends its position to a Pixhawk flight controller running PX4, which steers the six-rotor drone. The drone lowers the delivery box on a rope without landing. A load cell measures the pull on the rope. If someone pulls it, an ESP32 sounds an alarm and cuts the rope. The flight part is tested in Gazebo with PX4, and the rope protection circuit in Proteus.</desc>
             <defs>
               <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                 <path d="M0 0 L10 5 L0 10 z" class="dg-arrowhead"/>
@@ -77,47 +106,47 @@
 
             <!-- validation boundary -->
             <rect x="16" y="16" width="848" height="388" rx="10" class="dg-zone"/>
-            <text x="36" y="44" class="dg-zone-label">SIMULATION &amp; VALIDATION — ROS2 · GAZEBO · PX4 SITL · URDF/XACRO AIRFRAME MODEL</text>
+            <text x="36" y="44" class="dg-zone-label">TESTED IN SIMULATION: GAZEBO AND PX4 FOR FLIGHT, PROTEUS FOR THE ROPE CIRCUIT</text>
 
             <!-- flight subsystem -->
             <text x="40" y="84" class="dg-group-label">FLIGHT</text>
             <rect x="40" y="96" width="210" height="76" rx="6" class="dg-box"/>
-            <text x="145" y="128" class="dg-title">Mission logic</text>
-            <text x="145" y="150" class="dg-sub">ROS2 nodes</text>
+            <text x="145" y="128" class="dg-title">Marker camera</text>
+            <text x="145" y="150" class="dg-sub">finds the marker</text>
 
             <rect x="335" y="96" width="210" height="76" rx="6" class="dg-box dg-box-key"/>
             <text x="440" y="128" class="dg-title">Flight controller</text>
-            <text x="440" y="150" class="dg-sub">Pixhawk · PX4</text>
+            <text x="440" y="150" class="dg-sub">Pixhawk 6C Pro · PX4</text>
 
             <rect x="630" y="96" width="210" height="76" rx="6" class="dg-box"/>
-            <text x="735" y="128" class="dg-title">Hexacopter airframe</text>
-            <text x="735" y="150" class="dg-sub">6 rotors</text>
+            <text x="735" y="128" class="dg-title">Hexacopter</text>
+            <text x="735" y="150" class="dg-sub">ZD850, 6 rotors</text>
 
             <line x1="250" y1="134" x2="331" y2="134" class="dg-line" marker-end="url(#arr)"/>
-            <text x="290" y="124" class="dg-edge">mission</text>
+            <text x="290" y="124" class="dg-edge">position</text>
             <line x1="545" y1="134" x2="626" y2="134" class="dg-line" marker-end="url(#arr)"/>
             <text x="585" y="124" class="dg-edge">motors</text>
 
             <!-- non-landing handoff -->
             <line x1="735" y1="172" x2="735" y2="262" class="dg-line dg-dashed" marker-end="url(#arr)"/>
-            <text x="747" y="214" class="dg-edge dg-edge-l">lowers payload</text>
+            <text x="747" y="214" class="dg-edge dg-edge-l">lowers the box</text>
             <text x="747" y="230" class="dg-edge dg-edge-l">(no landing)</text>
 
             <!-- delivery box subsystem -->
             <rect x="140" y="266" width="704" height="118" rx="8" class="dg-subzone"/>
-            <text x="156" y="290" class="dg-group-label">SMART DELIVERY BOX</text>
+            <text x="156" y="290" class="dg-group-label">ROPE AND ANTI-THEFT</text>
 
             <rect x="170" y="302" width="170" height="64" rx="6" class="dg-box"/>
-            <text x="255" y="330" class="dg-title">IMU</text>
-            <text x="255" y="350" class="dg-sub">box attitude</text>
+            <text x="255" y="330" class="dg-title">Load cell</text>
+            <text x="255" y="350" class="dg-sub">feels the pull</text>
 
             <rect x="410" y="302" width="170" height="64" rx="6" class="dg-box dg-box-key"/>
             <text x="495" y="330" class="dg-title">ESP32</text>
-            <text x="495" y="350" class="dg-sub">stabilisation control</text>
+            <text x="495" y="350" class="dg-sub">decides</text>
 
             <rect x="650" y="302" width="170" height="64" rx="6" class="dg-box"/>
-            <text x="735" y="330" class="dg-title">Stabilising fans</text>
-            <text x="735" y="350" class="dg-sub">keep payload level</text>
+            <text x="735" y="330" class="dg-title">Alarm and cutter</text>
+            <text x="735" y="350" class="dg-sub">protect the drone</text>
 
             <line x1="340" y1="334" x2="406" y2="334" class="dg-line" marker-end="url(#arr)"/>
             <line x1="580" y1="334" x2="646" y2="334" class="dg-line" marker-end="url(#arr)"/>
@@ -148,57 +177,66 @@
             </g>
           </svg>
         </div>
-        <figcaption class="mono">Two subsystems: the flight stack and the self-stabilising delivery box, both modelled and validated in simulation.</figcaption>
+        <figcaption class="mono">The camera keeps the drone above the marker. If someone pulls the rope, the alarm sounds and the rope is cut.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="case-section">
+    <div class="wrap case-grid case-grid-even">
+      <div>
+        <div class="section-head reveal"><div><h2>Two boxes, one test</h2></div></div>
+        <div class="case-body reveal">
+          <p>A box on a rope swings in the wind. We designed one that fights back with two fans, and one that relies on fins and a heavy base.</p>
+          <p>We're building the one with <b>fins</b>. It's lighter and cheaper, it has nothing electronic keeping it steady that could fail, and it's the only one that gets home with the 15% battery we ask for.</p>
+          <p>It also swings four times as much, and it missed our own 5° limit. That's the price.</p>
+        </div>
+      </div>
+      <div class="glass compare-wrap reveal">
+        <table class="compare">
+    <caption class="sr-only">Simulation and design results for the two boxes. The better value is bold.</caption>
+    <thead><tr><td></td>
+      <th scope="col"><img src="images/payra-box-a.webp" width="500" height="400" loading="lazy" alt="">Fans</th>
+      <th scope="col"><img src="images/payra-box-b.webp" width="500" height="400" loading="lazy" alt="">Fins, our choice</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Swing in a 4 m/s gust<small>Limit 5°</small></th><td class="good">5°</td><td>21°</td></tr>
+      <tr><th scope="row">Time to settle</th><td class="good">3 s</td><td>12 s</td></tr>
+      <tr><th scope="row">Target accuracy</th><td class="good">±1 m</td><td>±2–3 m</td></tr>
+      <tr><th scope="row">Battery left at home<small>Needs 15%</small></th><td>8%</td><td class="good">16%</td></tr>
+      <tr><th scope="row">Highest current</th><td>165 A</td><td class="good">146.5 A</td></tr>
+      <tr><th scope="row">Weight of the box</th><td>855 g</td><td class="good">735 g</td></tr>
+      <tr><th scope="row">Cost of the system<small>In taka</small></th><td>137,100</td><td class="good">129,200</td></tr>
+    </tbody>
+  </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section">
     <div class="wrap case-grid">
-      <div class="section-head reveal"><div><span class="sec-tag">03</span><h2>Key specs</h2></div></div>
+      <div class="section-head reveal"><div><h2>Key specs</h2></div></div>
       <dl class="spec spec-lg glass reveal">
-        <div><dt>Platform</dt><dd>Hexacopter (6 rotors)</dd></div>
-        <div><dt>Flight controller</dt><dd>Pixhawk running PX4</dd></div>
-        <div><dt>Delivery method</dt><dd>Non-landing: payload lowered in a smart box</dd></div>
-        <div><dt>Payload control</dt><dd>ESP32 + IMU, active fan stabilisation</dd></div>
-        <div><dt>Software</dt><dd>ROS2 pipeline</dd></div>
-        <div><dt>Simulation</dt><dd>Gazebo with PX4 SITL, URDF/xacro airframe model</dd></div>
-        <div><dt>Team</dt><dd>Five members (FYDP)</dd></div>
-        <div><dt>Status</dt><dd><i class="led led-build"></i>Simulation-validated; hardware being assembled</dd></div>
+        <div><dt>Frame</dt><dd>ZD850, six rotors</dd></div>
+        <div><dt>Flight controller</dt><dd>Pixhawk 6C Pro running PX4</dd></div>
+        <div><dt>Battery</dt><dd>6S, 16,000 mAh, about 8 minutes of flight</dd></div>
+        <div><dt>Payload</dt><dd>1.5 kg on a 20 m rope</dd></div>
+        <div><dt>Anti-theft</dt><dd>Alarm and rope cutter, only a simulated circuit so far</dd></div>
+        <div><dt>Simulation</dt><dd>Gazebo, PX4 and ROS 2</dd></div>
+        <div><dt>Status</dt><dd><i class="led led-build"></i>Tested in simulation, hardware being assembled</dd></div>
       </dl>
     </div>
   </section>
 
   <section class="case-section">
     <div class="wrap case-grid">
-      <div class="section-head reveal"><div><span class="sec-tag">04</span><h2>How it was validated</h2></div></div>
+      <div class="section-head reveal"><div><h2>What the simulation can't tell us</h2></div></div>
       <div class="case-body reveal">
-        <p>Before building hardware, the team validated the full system in simulation: <b>flight dynamics</b>, <b>delivery-box behaviour</b> and <b>mission logic</b>. It ran in Gazebo with PX4 software-in-the-loop (SITL) over a ROS2 pipeline.</p>
-        <p>The airframe was modelled in <b>URDF/xacro</b> for simulation.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="wrap case-grid">
-      <div class="section-head reveal"><div><span class="sec-tag">05</span><h2>Design report</h2></div></div>
-      <div class="case-body reveal">
-        <p>Alongside the build, the team wrote a formal FYDP design report covering:</p>
         <ul class="case-list">
-          <li>System specifications</li>
-          <li>Requirements engineering</li>
-          <li>Design constraints</li>
-          <li>Trade-off tables for conflicting requirements</li>
+          <li>The wind test used a 200 g box. A loaded one weighs more than 2 kg and will swing less, so the numbers compare the two designs and nothing more.</li>
+          <li>The real drone should hover at 15 m. In the simulation it hovers at 4 to 5 m.</li>
+          <li>The box goes down and comes back up, but it doesn't open yet.</li>
+          <li>The weight of the drone is an estimate until we put it on a scale.</li>
         </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="case-section">
-    <div class="wrap case-grid">
-      <div class="section-head reveal"><div><span class="sec-tag">06</span><h2>Status</h2></div></div>
-      <div class="case-body reveal">
-        <p>Payra is validated in simulation. Physical assembly of the hexacopter frame and the ESP32 delivery box is underway.</p>
         <p class="case-cta"><a class="btn btn-primary" href="index.html#projects">← More projects</a> <a class="btn btn-ghost" href="index.html#contact">Get in touch</a></p>
       </div>
     </div>
@@ -213,7 +251,8 @@
   </div>
 </footer>
 
-<script src="plotter.js?v=20261127d"></script>
-<script src="case.js?v=20261127d"></script>
+<script src="video.js?v=20261204l"></script>
+<script src="plotter.js?v=20261204l"></script>
+<script src="case.js?v=20261204l"></script>
 </body>
 </html>

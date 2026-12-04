@@ -493,6 +493,11 @@
       }
     });
   });
+  document.querySelectorAll('[data-copy-text]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      showToast(await copyText(btn.dataset.copyText) ? 'BibTeX copied ✓' : 'Copy failed');
+    });
+  });
   document.querySelectorAll('[data-open-chat]').forEach(el => {
     el.addEventListener('click', (e) => { e.preventDefault(); setChat(true); });
   });
@@ -615,10 +620,10 @@
     let lastFocused = null;
 
     function openGalleryModal(trigger){
-      const isTextOnly = trigger.hasAttribute('data-detail') && !trigger.dataset.img;
+      const img = trigger.dataset.img || trigger.dataset.modalImg;   // data-modal-img: photo in the popup only
+      const isTextOnly = trigger.hasAttribute('data-detail') && !img;
       const title = trigger.dataset.title || '';
       const desc = trigger.dataset.desc || '';
-      const img = trigger.dataset.img;
       const link = trigger.dataset.link;
       const linkLabel = trigger.dataset.linkLabel || 'View source ↗';
       const tag = trigger.dataset.tag || (isTextOnly ? 'Research' : 'Milestone');
@@ -690,6 +695,7 @@
     document.querySelectorAll('[data-gallery], [data-detail]').forEach(slot => {
       slot.addEventListener('click', () => openGalleryModal(slot));
       slot.addEventListener('keydown', (e) => {
+        if (e.target !== slot) return;                  // Enter on a link inside the card follows the link
         if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openGalleryModal(slot); }
       });
     });

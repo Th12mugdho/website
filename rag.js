@@ -13,7 +13,8 @@
 ============================================================ */
 
 const RAG_CONFIG = {
-  mode: "auto",               // "auto" | "remote" | "local"
+  // GitHub Pages has no server, so the site answers from knowledge.js there
+  mode: location.hostname.endsWith("github.io") ? "local" : "auto",   // "auto" | "remote" | "local"
   apiEndpoint: "/api/chat",   // same origin as the site when served by server.js
   historyTurns: 6,            // visitor+assistant exchanges sent for context
   firstByteTimeoutMs: 25000,
@@ -41,6 +42,7 @@ const RAG_CONFIG = {
     })
     .filter(s => s.score >= RAG_CONFIG.minScore)
     .sort((a, b) => b.score - a.score)
+    .filter((s, i, all) => s.score >= all[0].score * 0.8)   // only add a second answer if it fits nearly as well
     .slice(0, topK)
     .map(s => s.chunk);
   }
@@ -48,7 +50,7 @@ const RAG_CONFIG = {
     const chunks = retrieve(question, RAG_CONFIG.topK);
     if (!chunks.length){
       return {
-        text: "I don't have anything on that yet. Try asking about Payra, MechaHex, his publications, leadership roles, or how to get in touch, or email him at tasneemulhassan12@gmail.com.",
+        text: "I don't have anything on that yet. Try asking about Payra, MechaHex, the papers or the circuits, or write to tasneemulhassan12@gmail.com.",
         sources: []
       };
     }
@@ -241,9 +243,8 @@ const RAG_CONFIG = {
           note.textContent = err.notice + " Here's what I have offline:";
           botEl.appendChild(note);
         }
-        const p = document.createElement("p");
-        p.textContent = local.text;
-        botEl.appendChild(p);
+        const linked = local.text.replace(/https?:\/\/([^\s)]*[^\s).,])/g, "[$1]($&)");
+        botEl.insertAdjacentHTML("beforeend", renderMarkdown(linked));
         addSources(botEl, local.sources);
         history.push({ role: "assistant", content: local.text });
       } else {
