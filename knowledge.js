@@ -121,6 +121,18 @@ window.KNOWLEDGE_BASE = [
     text: "Tasneemul co-authored 'G-Buffer-Guided Feature Modulation for Lightweight Rendered Image Super-Resolution' with Md. Shahariar Hossain and Amirul Islam, published open access in Array (Elsevier), Volume 32, December 2026, article 101324 (https://www.sciencedirect.com/science/article/pii/S2590005626006478). It proposes a dual-image guided super-resolution framework for rendered frames that uses G-buffer albedo alongside the low-resolution color buffer, comparing convolution, attention, and FiLM-based designs. The FiLM-based FGSR-L model achieves the highest mean PSNR/SSIM across three scales and beats SwinIR by 1.82 dB at x4, and an 11,000-pair RGB-albedo dataset is released."
   },
   {
+    id: "fabotronix",
+    category: "Experience",
+    keywords: ["fabotronix", "instructor", "teaching", "internship", "intern", "job", "work", "experience", "course", "ros"],
+    text: "Tasneemul has been a Robotics Instructor at FaboTronix in Dhaka (internship) since August 2026. Tasneemul designed a 16-class advanced robotics and AI course for university students, writes the course material, teaches the classes and hands-on sessions, and works in R&D on new robotics products. Skills used: robot programming, ROS, robot simulation, robotics software and teaching."
+  },
+  {
+    id: "bsrm",
+    category: "Experience",
+    keywords: ["bsrm", "industrial", "training", "trainee", "attachment", "steel", "plc", "scada", "siemens", "substation", "experience", "vfd"],
+    text: "In August 2026 Tasneemul completed industrial training at BSRM's steel plant in Mirsharai, Chattogram, through the BSRM–BRACU Experiential Learning initiative. Tasneemul followed production from scrap to finished rebar, studied the 230 kV substation and protection relays, observed motor starters, ABB variable-frequency drives, Siemens S7-400 and S7-1500 PLCs and SCADA, and trained in electrical safety."
+  },
+  {
     id: "leadership-bueec",
     category: "Leadership",
     keywords: ["president", "bueec", "club", "leadership", "electrical electronics club"],
