@@ -27,8 +27,8 @@ window.KNOWLEDGE_BASE = [
   {
     id: "education",
     category: "Education",
-    keywords: ["education", "university", "cgpa", "degree", "school", "hsc", "ssc", "brac"],
-    text: "Tasneemul is finishing a BSc in Electrical and Electronic Engineering at BRAC University (January 2027) with a CGPA of 3.61 out of 4.0. Before that came HSC and SSC in Science at Rajshahi University School, both with 5.00 out of 5.00."
+    keywords: ["education", "university", "degree", "school", "hsc", "ssc", "brac"],
+    text: "Tasneemul is finishing a BSc in Electrical and Electronic Engineering at BRAC University, graduating in January 2027. Before that came HSC and SSC in Science at Rajshahi University School, both with 5.00 out of 5.00."
   },
   {
     id: "payra",
@@ -142,7 +142,7 @@ window.KNOWLEDGE_BASE = [
     id: "leadership-other",
     category: "Leadership",
     keywords: ["natural sciences club", "robotics club", "apprentice", "director", "event management"],
-    text: "Tasneemul was Director of Event Management at the BRAC University Natural Sciences Club (Dec 2024–Dec 2025): co-managing its football team to runner-up in the BRAC University Football League Season 11, organizing outreach such as the 'Sunshine & Strength: Vitamin D Awareness Drive' (over 200 students) and increasing club engagement by 30%. Tasneemul was also Apprentice of Research and Project Management at the Robotics Club of BRAC University (Oct 2022–Feb 2026), teaching school students about line-follower and soccer robots at the Robobytes workshop (BRAC Hope Festival 2023) and organizing the national robotics competition Traction 2025. Tasneemul is a Bronze Standard Awardee of The Duke of Edinburgh's International Award (2023)."
+    text: "Tasneemul was Director of Event Management at the BRAC University Natural Sciences Club (Dec 2024–Dec 2025): co-managing its football team to runner-up in the BRAC University Football League Season 11, organizing outreach such as the 'Sunshine & Strength: Vitamin D Awareness Drive' (over 200 students) and increasing club engagement by 30%. Tasneemul was also Apprentice of Research and Project Management at the Robotics Club of BRAC University (Oct 2022–Feb 2026), teaching school students about line-follower and soccer robots at the Robobytes workshop (BRAC Hope Festival 2023) and organizing the national robotics competition Traction 2025. Tasneemul is a Bronze Standard Awardee of The Duke of Edinburgh's International Award (May 2023 – February 2024)."
   },
   {
     id: "achievements",
@@ -154,7 +154,7 @@ window.KNOWLEDGE_BASE = [
     id: "cocurricular",
     category: "Co-curricular",
     keywords: ["duke of edinburgh", "mun", "cricket", "editor", "delegate", "volunteer"],
-    text: "Tasneemul earned the Bronze Standard Award from The Duke of Edinburgh's International Award (2023), completing library assistance, photography, and sports coaching components. Tasneemul was Editor-in-Chief of Tigers Cricket, a digital sports blog, and represented Sudan (WHO) and Uganda (UNICEF) as an MUN delegate."
+    text: "Tasneemul earned the Bronze Standard Award from The Duke of Edinburgh's International Award (May 2023 – February 2024), completing library assistance, photography, and sports coaching components. Tasneemul was Editor-in-Chief of Tigers Cricket, a digital sports blog, and represented Sudan (WHO) and Uganda (UNICEF) as an MUN delegate."
   },
   {
     id: "skills",

@@ -461,7 +461,7 @@ main section:not(#home){ content-visibility:auto; contain-intrinsic-size:auto 90
   transition:border-color .3s ease, box-shadow .3s ease, background .3s ease;
 }
 /* A node lights up the moment the charge reaches it */
-.tl-node.lit{ border-color:var(--cyan); box-shadow:0 0 0 4px rgba(34,230,255,.12), 0 0 14px rgba(34,230,255,.6); animation:nodeOn .45s ease-out; }
+.tl-node.lit{ background:var(--cyan); border-color:var(--cyan); box-shadow:0 0 0 4px rgba(34,230,255,.12), 0 0 14px rgba(34,230,255,.6); animation:nodeOn .45s ease-out; }
 @keyframes nodeOn{ 0%{ transform:scale(.6); } 60%{ transform:scale(1.25); } 100%{ transform:scale(1); } }
 .tl-item.is-current .tl-node.lit{ background:var(--cyan); animation:nodeOn .45s ease-out, pulse 2.4s .45s infinite; }
 .tl-card{ padding:24px 26px; }
@@ -1308,7 +1308,7 @@ details.m-collapse > summary::-webkit-details-marker{ display:none; }
 [data-theme="light"] .case-link, [data-theme="light"] .more-repos a{ border-bottom-color:rgba(255,200,87,.45); }
 [data-theme="light"] .project-card .tag{ color:var(--markup); border-color:rgba(255,200,87,.45); background:rgba(255,200,87,.08); }
 [data-theme="light"] nav.links a.active{ color:var(--markup); }
-[data-theme="light"] .tl-item.is-current .tl-node.lit{ background:var(--markup); border-color:var(--markup); }
+[data-theme="light"] .tl-node.lit{ background:var(--markup); border-color:var(--markup); }
 [data-theme="light"] .skill-filter button[aria-pressed="true"]{ background:var(--markup); color:#1B1300; }
 
 [data-theme="light"] .project-card:hover,
