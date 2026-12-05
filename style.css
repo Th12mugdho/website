@@ -1467,4 +1467,6 @@ details.m-collapse > summary::-webkit-details-marker{ display:none; }
 
 /* Alarm clock card */
 .pf-body .pf-wave{ margin:16px 0 4px; }
+/* SRAM card: white diagrams shown whole */
+.pf-diagrams img{ object-fit:contain; background:#fff; padding:8px; }
 @media (min-width:1001px){ #electronics{ grid-template-columns:repeat(3,minmax(0,1fr)); } }

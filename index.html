@@ -42,8 +42,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css?v=20261205y">
-  <script src="vt.js?v=20261205y"></script>
+  <link rel="stylesheet" href="style.css?v=20261205z">
+  <script src="vt.js?v=20261205z"></script>
 </head>
 <body>
 
@@ -499,6 +499,44 @@
               <div><dt>Status</dt><dd><i class="led led-course"></i>Course project · EEE411L</dd></div>
             </dl>
             <a class="case-link mono js-stop-propagation" href="https://github.com/Th12mugdho/digital-alarm-clock" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="glass project-card project-featured project-clickable" tabindex="0" role="button" data-detail
+            data-skills="vlsi" data-short="SRAM controller"
+            data-modal-img="images/sram-rtl.webp"
+            data-link="https://github.com/Th12mugdho/VHDL-SRAM-Controller" data-link-label="View on GitHub ↗"
+            data-title="SRAM controller in VHDL"
+            data-tag="Digital design"
+            data-role="Course project for EEE413 (Digital System Design), BRAC University, Summer 2026."
+            data-problem="An asynchronous SRAM has no clock. Its chip-enable, output-enable and write-enable lines have to switch in the right order, and the shared data bus must never be driven by both sides at once."
+            data-approach="A four-state machine (idle, read, write, done) sits between the host and an 8-word × 8-bit SRAM. It latches the address and data, holds the strobes low for three clock cycles, and drives the data bus only while writing. If a read and a write arrive together, the read wins."
+            data-outcome="A self-checking testbench passed all 10 tests: a write and read-back at every address, plus the read-and-write-together case. Xilinx ISE synthesised it for an Artix-7 using 15 registers and 14 LUTs, with an estimated top speed of about 655 MHz before place and route.">
+          <div class="pf-media">
+            <figure class="pf-map">
+              <img class="pf-photo" src="images/sram-rtl.webp" width="1200" height="429" loading="lazy" alt="Synthesised RTL schematic of the SRAM controller, with registers and gates wired in red and green" draggable="false">
+              <figcaption class="mono">The controller after synthesis in Xilinx ISE.</figcaption>
+            </figure>
+            <div class="pf-shots pf-shots-2 pf-diagrams">
+              <figure><img src="images/sram-states.webp" width="610" height="705" loading="lazy" alt="State diagram: Idle goes to Read or Write, both go to Done, Done returns to Idle" draggable="false"><figcaption class="mono">The four states</figcaption></figure>
+              <figure><img src="images/sram-datapath.webp" width="992" height="835" loading="lazy" alt="Datapath: address and write-data registers feed the SRAM through a tri-state driver, and a read-data register returns data to the CPU" draggable="false"><figcaption class="mono">How data moves</figcaption></figure>
+            </div>
+          </div>
+          <div class="pf-body">
+            <span class="tag">Digital design</span>
+            <h3>SRAM controller in VHDL</h3>
+            <p>A small state machine that reads and writes an 8 × 8 asynchronous SRAM, switching its control lines in the right order and keeping the shared data bus safe.</p>
+            <figure class="pf-map pf-wave">
+              <img class="pf-photo" src="images/sram-wave.webp" width="947" height="303" loading="lazy" alt="Simulation waveform of a read, with data_out changing to 10101011" draggable="false">
+              <figcaption class="mono">Simulation: reading back the byte written earlier (10101011).</figcaption>
+            </figure>
+            <dl class="spec">
+              <div><dt>Code</dt><dd>VHDL · 4-state Moore machine</dd></div>
+              <div><dt>Memory</dt><dd>8 words × 8 bits</dd></div>
+              <div><dt>Tests</dt><dd>10 of 10 passed</dd></div>
+              <div><dt>Synthesis</dt><dd>Artix-7 · 15 registers · 14 LUTs</dd></div>
+              <div><dt>Status</dt><dd><i class="led led-course"></i>Course project · EEE413</dd></div>
+            </dl>
+            <a class="case-link mono js-stop-propagation" href="https://github.com/Th12mugdho/VHDL-SRAM-Controller" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>
         <article class="glass project-card project-clickable" tabindex="0" role="button" data-detail
@@ -1106,12 +1144,12 @@
 
 <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
-<script src="video.js?v=20261205y"></script>
-<script src="plotter.js?v=20261205y"></script>
-<script src="mission.js?v=20261205y"></script>
-<script src="knowledge.js?v=20261205y"></script>
-<script src="rag.js?v=20261205y"></script>
-<script src="script.js?v=20261205y"></script>
+<script src="video.js?v=20261205z"></script>
+<script src="plotter.js?v=20261205z"></script>
+<script src="mission.js?v=20261205z"></script>
+<script src="knowledge.js?v=20261205z"></script>
+<script src="rag.js?v=20261205z"></script>
+<script src="script.js?v=20261205z"></script>
 
 </body>
 </html>

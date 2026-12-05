@@ -85,10 +85,16 @@ window.KNOWLEDGE_BASE = [
     text: "For EEE411L (VLSI Design), Tasneemul worked in a group of five on a 24-hour digital alarm clock, taken from SystemVerilog code to a chip layout. It was simulated in Cadence Xcelium, synthesised with Genus (180 cells, about 419 square micrometres) and laid out in Innovus with no design rule violations. The alarm lasts one minute. Code: https://github.com/Th12mugdho/digital-alarm-clock"
   },
   {
+    id: "sram-controller",
+    category: "Digital Design",
+    keywords: ["vhdl", "sram", "memory controller", "fsm", "state machine", "xilinx", "ise", "artix", "fpga", "eee413", "digital system design"],
+    text: "For EEE413 (Digital System Design, Summer 2026), Tasneemul built a VHDL controller for an 8-word by 8-bit asynchronous SRAM. A four-state Moore machine (idle, read, write, done) sequences the active-low chip, output and write enables, holds the address and data steady, and drives the shared data bus only while writing; a read wins if both requests arrive together. A self-checking testbench passed 10 of 10 tests. Xilinx ISE 14.7 synthesised it for an Artix-7 with 15 registers and 14 LUTs and an estimated Fmax of about 655 MHz before place and route. Code: https://github.com/Th12mugdho/VHDL-SRAM-Controller"
+  },
+  {
     id: "github",
     category: "GitHub",
     keywords: ["github", "repositories", "code", "repo", "source"],
-    text: "Tasneemul's code is on GitHub at https://github.com/Th12mugdho, including the Payra simulation, the ESP32 trainer kit, MechaHex, human detection, the music genre model, the churn analysis and the SystemVerilog alarm clock."
+    text: "Tasneemul's code is on GitHub at https://github.com/Th12mugdho, including the Payra simulation, the ESP32 trainer kit, MechaHex, human detection, the music genre model, the churn analysis, the SystemVerilog alarm clock and the VHDL SRAM controller."
   },
   {
     id: "filters",
