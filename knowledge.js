@@ -16,7 +16,7 @@ window.KNOWLEDGE_BASE = [
     id: "summary",
     category: "About",
     keywords: ["who", "about", "summary", "background", "intro", "engineer"],
-    text: "Md. Tasneemul Hassan is a final-year Electrical and Electronic Engineering student at BRAC University in Dhaka, finishing in December 2026. Tasneemul works on robotics, embedded systems and simulation, is one of the five people building Payra, a delivery drone that never lands, and is President of the BRAC University Electrical and Electronic Club (BUEEC)."
+    text: "Md. Tasneemul Hassan is a final-year Electrical and Electronic Engineering student at BRAC University in Dhaka, finishing in January 2027. Tasneemul works on robotics, embedded systems and simulation, is one of the five people building Payra, a delivery drone that never lands, and is President of the BRAC University Electrical and Electronic Club (BUEEC)."
   },
   {
     id: "testimonials",
@@ -28,7 +28,7 @@ window.KNOWLEDGE_BASE = [
     id: "education",
     category: "Education",
     keywords: ["education", "university", "cgpa", "degree", "school", "hsc", "ssc", "brac"],
-    text: "Tasneemul is finishing a BSc in Electrical and Electronic Engineering at BRAC University (December 2026) with a CGPA of 3.61 out of 4.0. Before that came HSC and SSC in Science at Rajshahi University School, both with 5.00 out of 5.00."
+    text: "Tasneemul is finishing a BSc in Electrical and Electronic Engineering at BRAC University (January 2027) with a CGPA of 3.61 out of 4.0. Before that came HSC and SSC in Science at Rajshahi University School, both with 5.00 out of 5.00."
   },
   {
     id: "payra",
@@ -58,7 +58,7 @@ window.KNOWLEDGE_BASE = [
     id: "led-flasher",
     category: "Electronics",
     keywords: ["555", "flasher", "altium", "pcb", "led"],
-    text: "The LED flasher board is a 555 timer circuit laid out in Altium for a course. The layout has wiring errors, including the timer output shorted to ground, and the notes explain each one. Files: https://github.com/Th12mugdho/esp32-trainer-kit/tree/main/sub-projects/led-flasher-pcb"
+    text: "The LED flasher board is a 555 timer circuit and its power supply, laid out in Altium for a course. Files: https://github.com/Th12mugdho/esp32-trainer-kit/tree/main/sub-projects/led-flasher-pcb"
   },
   {
     id: "human-detection",
@@ -124,25 +124,25 @@ window.KNOWLEDGE_BASE = [
     id: "fabotronix",
     category: "Experience",
     keywords: ["fabotronix", "instructor", "teaching", "internship", "intern", "job", "work", "experience", "course", "ros"],
-    text: "Tasneemul has been a Robotics Instructor at FaboTronix in Dhaka (internship) since August 2026. Tasneemul designed a 16-class advanced robotics and AI course for university students, writes the course material, teaches the classes and hands-on sessions, and works in R&D on new robotics products. Skills used: robot programming, ROS, robot simulation, robotics software and teaching."
+    text: "Tasneemul has been a Robotics Instructor (Intern) at FaboTronix in Dhaka since August 2026. Tasneemul designed a 16-class advanced robotics and artificial intelligence course and wrote the complete course material, teaches it through hands-on classes, and does research and development on robotics hardware and software."
   },
   {
     id: "bsrm",
     category: "Experience",
     keywords: ["bsrm", "industrial", "training", "trainee", "attachment", "steel", "plc", "scada", "siemens", "substation", "experience", "vfd"],
-    text: "In August 2026 Tasneemul completed industrial training at BSRM's steel plant in Mirsharai, Chattogram, through the BSRM–BRACU Experiential Learning initiative. Tasneemul followed production from scrap to finished rebar, studied the 230 kV substation and protection relays, observed motor starters, ABB variable-frequency drives, Siemens S7-400 and S7-1500 PLCs and SCADA, and trained in electrical safety."
+    text: "In August 2026 Tasneemul was an Industrial Trainee at the BSRM Steel Plant in Mirsharai, Chattogram, through the BSRM–BRAC University Experiential Learning Program. Tasneemul studied steel production and the operation of a 230 kV substation, including protection relays and solar power integration, examined industrial automation with Siemens PLCs, SCADA, motor starters and drives, and completed industrial safety training."
   },
   {
     id: "leadership-bueec",
     category: "Leadership",
     keywords: ["president", "bueec", "club", "leadership", "electrical electronics club"],
-    text: "Tasneemul is President of the BRAC University Electrical and Electronics Club (BUEEC) since February 2026, having previously served as Assistant Director of Research & Development (Dec 2024–Mar 2026) and General Member (Oct 2022–Jan 2025). Tasneemul directed research initiatives, led the club's involvement in the BSRM School of Engineering inauguration ceremony, planned technical workshops on embedded systems and ML, and directed Spectra 3.0 and the Intra EEE Football Tournament 2026."
+    text: "Tasneemul has been President of the BRAC University Electrical and Electronic Club (BUEEC) since February 2026, after serving as Assistant Director of Research and Development. Tasneemul directs research initiatives, managed the club's role in the BSRM School of Engineering inauguration ceremony 2025, led workshops on embedded systems and machine learning, directed Spectra 3.0, organized the Intra EEE Football Tournament 2026, organized a Robotics Outreach Program at KB School, Bangladesh Agricultural University, Mymensingh, coordinated an online seminar on satellite-based tracking of electricity access in Bangladesh with a University of Michigan keynote speaker, and represented the club at the Club Leadership Bootcamp 2026."
   },
   {
     id: "leadership-other",
     category: "Leadership",
     keywords: ["natural sciences club", "robotics club", "apprentice", "director", "event management"],
-    text: "Beyond BUEEC, Tasneemul was Director of Event Management at the BRAC University Natural Sciences Club (Dec 2024–Dec 2025), running outreach programs like the 'Sunshine & Strength: Vitamin D Awareness Drive' and boosted club engagement by 30%. Tasneemul was also an Apprentice in Research & Project Management at the Robotics Club of BRAC University (2022–2026), organizing the national robotics competition 'Traction 2025'."
+    text: "Tasneemul was Director of Event Management at the BRAC University Natural Sciences Club (Dec 2024–Dec 2025): co-managing its football team to runner-up in the BRAC University Football League Season 11, organizing outreach such as the 'Sunshine & Strength: Vitamin D Awareness Drive' (over 200 students) and increasing club engagement by 30%. Tasneemul was also Apprentice of Research and Project Management at the Robotics Club of BRAC University (Oct 2022–Feb 2026), teaching school students about line-follower and soccer robots at the Robobytes workshop (BRAC Hope Festival 2023) and organizing the national robotics competition Traction 2025. Tasneemul is a Bronze Standard Awardee of The Duke of Edinburgh's International Award (2023)."
   },
   {
     id: "achievements",
