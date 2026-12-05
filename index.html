@@ -42,8 +42,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css?v=20261205i">
-  <script src="vt.js?v=20261205i"></script>
+  <link rel="stylesheet" href="style.css?v=20261205w">
+  <script src="vt.js?v=20261205w"></script>
 </head>
 <body>
 
@@ -109,6 +109,7 @@
       <a href="#about" data-nav="about">About</a>
       <a href="#research" data-nav="research">Research</a>
       <a href="#experience" data-nav="experience">Experience</a>
+      <a href="#gallery" data-nav="gallery">Moments</a>
       <a href="#contact" data-nav="contact">Contact</a>
     </nav>
     <div class="nav-actions">
@@ -125,6 +126,7 @@
   <a href="#about" data-drawer-nav="about">About <span class="arrow">→</span></a>
   <a href="#research" data-drawer-nav="research">Research <span class="arrow">→</span></a>
   <a href="#experience" data-drawer-nav="experience">Experience <span class="arrow">→</span></a>
+  <a href="#gallery" data-drawer-nav="gallery">Moments <span class="arrow">→</span></a>
   <a href="#contact" data-drawer-nav="contact">Contact <span class="arrow">→</span></a>
   <a class="drawer-cta" href="#contact">Get in touch</a>
 </div>
@@ -375,6 +377,11 @@
             <div class="pf-shots pf-shots-2 pf-shots-low">
               <figure><img src="images/mechahex-side.webp" width="1400" height="788" loading="lazy" alt="MechaHex standing on a lab floor, six grey printed legs under orange servo wires" draggable="false"><figcaption class="mono">In the lab</figcaption></figure>
               <figure><img src="images/mechahex-sensors.webp" width="600" height="640" loading="lazy" alt="The robot’s web page showing its camera feed, minus 13.7 degrees and 154 percent humidity" draggable="false"><figcaption class="mono">154% humidity?</figcaption></figure>
+            </div>
+            <div class="pf-shots">
+              <figure><img src="images/mechahex-wiring.webp" width="1200" height="864" loading="lazy" alt="Hands wiring an Arduino Uno and buck converters on top of MechaHex" draggable="false"><figcaption class="mono">Wiring the build</figcaption></figure>
+              <figure><img src="images/mechahex-team-lab.webp" width="1200" height="828" loading="lazy" alt="Three team members kneeling behind MechaHex in the lab, with a laptop showing its logo" draggable="false"><figcaption class="mono">The team in the lab</figcaption></figure>
+              <figure><img src="images/mechahex-showcase.webp" width="1200" height="1036" loading="lazy" alt="The team standing behind MechaHex at a showcase table with its poster on the wall" draggable="false"><figcaption class="mono">At the showcase</figcaption></figure>
             </div>
           </div>
           <div class="pf-body">
@@ -925,8 +932,48 @@
         <div>
           <h2>Moments &amp; Milestones</h2>
         </div>
+        <div class="slider-nav">
+          <button class="snav" id="galleryPrev" aria-label="Previous photos">←</button>
+          <button class="snav" id="galleryNext" aria-label="Next photos">→</button>
+        </div>
       </div>
-      <div class="gallery-grid">
+      <div class="gallery-grid slider" id="galleryTrack">
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/bsrm-training.webp"
+            data-title="BSRM industrial training"
+            data-desc="At the BSRM steel plant in Mirsharai, Chattogram, during the BSRM–BRAC University industrial training program in August 2026.">
+          BSRM industrial<br>training
+        </div>
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/leadership-bootcamp.webp"
+            data-title="Club Leadership Bootcamp 2026"
+            data-desc="Represented BUEEC at the Club Leadership Bootcamp 2026, organized by the BRAC University Office of Co-curricular Activities, with training in team building, organizational management, conflict management and inter-club collaboration.">
+          Leadership<br>bootcamp
+        </div>
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/convocation-volunteer.webp"
+            data-title="16th Convocation, BRAC University"
+            data-desc="Volunteering with the team at the 16th Convocation of BRAC University.">
+          16th convocation<br>volunteer
+        </div>
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/volunteer-appreciation.webp"
+            data-title="Volunteer Appreciation Ceremony"
+            data-desc="With fellow volunteers, BRAC University's Vice-Chancellor and Registrar at the volunteer appreciation ceremony.">
+          Volunteer<br>appreciation
+        </div>
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/club-fair.webp"
+            data-title="BRAC University Club Fair"
+            data-desc="With the BUEEC team at our booth at the BRAC University club fair.">
+          Club fair<br>BUEEC booth
+        </div>
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/eee-iftar.webp"
+            data-title="Dawat-EEE-Iftar"
+            data-desc="The EEE community together at Dawat-EEE-Iftar, BRAC University.">
+          Dawat-EEE-Iftar
+        </div>
         <div class="glass gallery-slot reveal" 
             tabindex="0" 
             role="button" 
@@ -951,6 +998,13 @@
         <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery data-title="BUEEC Leadership" data-desc="The BRAC University Electrical and Electronics Club team — where Tasneemul serves as President, directing research initiatives and cross-functional projects." style="transition-delay:.02s;">BUEEC team<br>portrait</div>
         <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery data-title="Payra — Build Phase" data-desc="Assembling the Pixhawk-controlled hexacopter frame and ESP32 smart delivery box for Payra, the Final Year Design Project autonomous delivery drone." style="transition-delay:.03s;">Payra build<br>in progress</div>
         -->
+        <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery
+            data-img="images/bunsc-promotion.webp"
+            data-title="Director of Event Management, BUNSC"
+            data-desc="Receiving my letter of promotion to Director of Event Management at the BRAC University Natural Sciences Club (BUNSC)."
+            style="transition-delay:.06s;">
+          BUNSC<br>promotion
+        </div>
         <div class="glass gallery-slot reveal" 
             tabindex="0" 
             role="button" 
@@ -966,6 +1020,7 @@
         <div class="glass gallery-slot reveal" tabindex="0" role="button" data-gallery data-title="Lab Bench Session" data-desc="Debugging active filter circuits and Bode-plot measurements as part of coursework in Electronic Circuits II." style="transition-delay:.06s;">Lab bench<br>session</div>
         -->
       </div>
+      <div class="gallery-dots" id="galleryDots"></div>
     </div>
   </section>
 
@@ -1041,12 +1096,12 @@
 
 <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
-<script src="video.js?v=20261205i"></script>
-<script src="plotter.js?v=20261205i"></script>
-<script src="mission.js?v=20261205i"></script>
-<script src="knowledge.js?v=20261205i"></script>
-<script src="rag.js?v=20261205i"></script>
-<script src="script.js?v=20261205i"></script>
+<script src="video.js?v=20261205w"></script>
+<script src="plotter.js?v=20261205w"></script>
+<script src="mission.js?v=20261205w"></script>
+<script src="knowledge.js?v=20261205w"></script>
+<script src="rag.js?v=20261205w"></script>
+<script src="script.js?v=20261205w"></script>
 
 </body>
 </html>

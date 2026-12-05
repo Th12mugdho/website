@@ -558,6 +558,8 @@ main section:not(#home){ content-visibility:auto; contain-intrinsic-size:auto 90
   display:flex; align-items:center; justify-content:center;
 }
 .gallery-modal-media img{ width:100%; height:100%; object-fit:cover; }
+.gallery-modal-media.whole{ aspect-ratio:auto; background:#000; }
+.gallery-modal-media.whole img{ height:auto; max-height:64vh; object-fit:contain; }
 .gallery-modal-media .media-placeholder{
   position:absolute; inset:0;
   background-image:linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
@@ -1323,6 +1325,8 @@ details.m-collapse > summary::-webkit-details-marker{ display:none; }
 .pf-flip .pf-media{ order:2; }
 .pf-flip .pf-video img{ aspect-ratio:16/9; object-fit:cover; }
 .pf-shots-low figure:last-child img{ object-position:50% 100%; }
+.pf-shots img[src*="mechahex-showcase"]{ object-position:50% 20%; }
+.pf-shots img[src*="mechahex-team-lab"]{ object-position:50% 30%; }
 .pf-media, .pf-video, .pf-photo, .pf-frame{ min-width:0; }
 .pf-video, .pf-photo, .pf-frame, .pf-shots img{ border:1px solid var(--glass-border); border-radius:var(--radius-md); }
 .pf-video{ position:relative; display:block; overflow:hidden; background:#000; }
@@ -1399,12 +1403,26 @@ details.m-collapse > summary::-webkit-details-marker{ display:none; }
   .compare th, .compare td{ padding:9px 6px; }
 }
 
-/* Three photos in one row; on phones one wide, then two */
-@media (min-width:761px){
-  .gallery-grid{ grid-template-columns:repeat(3,1fr); }
-  .gallery-slot{ aspect-ratio:4/3; }
+/* Moments: a sliding row of photos with arrows and dots */
+.gallery-grid.slider{ display:flex; gap:16px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:6px 2px 4px; }
+.gallery-grid.slider::-webkit-scrollbar{ display:none; }
+.gallery-grid.slider > .gallery-slot{ flex:0 0 calc((100% - 32px) / 2.6); aspect-ratio:4/3; scroll-snap-align:start; }
+@media (max-width:760px){
+  .gallery-grid.slider{ gap:12px; }
+  .gallery-grid.slider > .gallery-slot{ flex-basis:84%; }
 }
-@media (max-width:760px){ .gallery-slot:first-child{ grid-column:1 / -1; aspect-ratio:2/1; } }
+.slider-nav{ display:flex; gap:8px; }
+.snav{ width:40px; height:40px; border-radius:4px; border:1px solid var(--glass-border); background:var(--glass); color:var(--text); font-size:16px; display:flex; align-items:center; justify-content:center; transition:border-color .2s ease, color .2s ease, opacity .2s ease; }
+.snav:hover:not(:disabled){ border-color:rgba(34,230,255,.45); color:var(--cyan); }
+.snav:disabled{ opacity:.35; cursor:default; }
+.gallery-dots{ display:flex; justify-content:center; gap:8px; margin-top:18px; }
+.gallery-dots .cdot{ width:8px; height:8px; padding:0; border-radius:999px; background:var(--glass-border); transition:width .25s ease, background .25s ease; }
+.gallery-dots .cdot.on{ width:22px; background:var(--cyan); }
+.gallery-dots[hidden]{ display:none; }
+.gallery-slot[data-img*="bunsc-promotion"] .gallery-thumb{ object-position:50% 25%; }
+.gallery-slot[data-img*="bsrm-training"] .gallery-thumb{ object-position:62% 30%; }
+.gallery-slot[data-img*="volunteer-appreciation"] .gallery-thumb{ object-position:85% 50%; }
+.gallery-slot[data-img*="convocation-volunteer"] .gallery-thumb{ object-position:50% 60%; }
 
 .skill-filter button[hidden]{ display:none; }
 

@@ -153,7 +153,7 @@
   const navPill = document.getElementById('navPill');
 
   function movePill(link){
-    if (!link){ navPill.style.width = '0px'; return; } // section with no nav link (hero, achievements, gallery)
+    if (!link){ navPill.style.width = '0px'; return; } // section with no nav link (hero, achievements)
     navPill.style.width = link.offsetWidth + 'px';
     navPill.style.transform = `translateX(${link.offsetLeft}px)`;
   }
@@ -565,6 +565,54 @@
     });
   }
 
+  // ---------- Moments slider: arrows, dots, swipe ----------
+  const gTrack = document.getElementById('galleryTrack');
+  if (gTrack){
+    const gPrev = document.getElementById('galleryPrev');
+    const gNext = document.getElementById('galleryNext');
+    const gDots = document.getElementById('galleryDots');
+    let stops = [];
+    const nearest = () => stops.reduce((b, s, i) => Math.abs(s - gTrack.scrollLeft) < Math.abs(stops[b] - gTrack.scrollLeft) ? i : b, 0);
+    const go = i => gTrack.scrollTo({ left: stops[Math.max(0, Math.min(stops.length - 1, i))], behavior: reducedMotion ? 'auto' : 'smooth' });
+    function update(){
+      const i = nearest();
+      [...gDots.children].forEach((d, k) => { d.classList.toggle('on', k === i); d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+      gPrev.disabled = gTrack.scrollLeft <= 2;
+      gNext.disabled = gTrack.scrollLeft >= gTrack.scrollWidth - gTrack.clientWidth - 2;
+    }
+    function build(){
+      // One stop per slide start, ending at the far right edge
+      const max = gTrack.scrollWidth - gTrack.clientWidth;
+      const base = gTrack.children[0].offsetLeft;
+      stops = [];
+      [...gTrack.children].forEach(s => {
+        const x = Math.min(s.offsetLeft - base, max);
+        if (!stops.length || x - stops[stops.length - 1] > 4) stops.push(x);
+      });
+      gDots.innerHTML = '';
+      stops.forEach((_, k) => {
+        const d = document.createElement('button');
+        d.className = 'cdot';
+        d.setAttribute('aria-label', `Go to photo ${k + 1}`);
+        d.addEventListener('click', () => go(k));
+        gDots.appendChild(d);
+      });
+      gDots.hidden = stops.length < 2;
+      update();
+    }
+    gPrev.addEventListener('click', () => go(nearest() - 1));
+    gNext.addEventListener('click', () => go(nearest() + 1));
+    let gQueued = false;
+    gTrack.addEventListener('scroll', () => {
+      if (gQueued) return;
+      gQueued = true;
+      requestAnimationFrame(() => { update(); gQueued = false; });
+    }, { passive:true });
+    window.addEventListener('resize', build);
+    window.addEventListener('load', build);
+    build();
+  }
+
   // ---------- Detail lightbox (Gallery photos + Research papers) ----------
   const galleryModal = document.getElementById('galleryModal');
   if (galleryModal){
@@ -663,6 +711,7 @@
         modalMedia.style.display = 'none';
       } else {
         modalMedia.style.display = 'flex';
+        modalMedia.classList.toggle('whole', trigger.hasAttribute('data-gallery')); // Moments photos: show the full picture, uncropped
         modalMedia.innerHTML = img
           ? `<img src="${escapeHTML(img)}" alt="${escapeHTML(title)}" draggable="false">`
           : `<div class="media-placeholder">Photo pending upload —<br>swap in a real image via this slot's data-img attribute</div>`;
