@@ -153,14 +153,14 @@ window.KNOWLEDGE_BASE = [
   {
     id: "achievements",
     category: "Achievements",
-    keywords: ["award", "honor", "champion", "runner-up", "finalist", "competition", "nhspc"],
-    text: "Tasneemul's honors include 1st Runner-up in a national-level technical competition, Champion in a departmental technical challenge, and 7th-rank Finalist at the National High School Programming Contest (NHSPC), which also led to a national camper nomination."
+    keywords: ["award", "honor", "champion", "runner-up", "finalist", "competition", "nhspc", "olympiad", "orion", "bcsir"],
+    text: "Tasneemul's honors include 7th-rank Finalist at the National High School Programming Contest (2020), with selection for the national camp; 1st Runner-up in the House of Physics at the Orion International Summit (2020); Finalist at the National Physics Olympiad (2020); Champion at the BCSIR Science Fest (2020); and Student of the Year at Rajshahi University School (2018)."
   },
   {
     id: "cocurricular",
     category: "Co-curricular",
-    keywords: ["duke of edinburgh", "mun", "cricket", "editor", "delegate", "volunteer"],
-    text: "Tasneemul earned the Bronze Standard Award from The Duke of Edinburgh's International Award (May 2023 – February 2024), completing library assistance, photography, and sports coaching components. Tasneemul was Editor-in-Chief of Tigers Cricket, a digital sports blog, and represented Sudan (WHO) and Uganda (UNICEF) as an MUN delegate."
+    keywords: ["duke of edinburgh", "mun", "cricket", "editor", "delegate", "volunteer", "certificate", "certification", "training", "course"],
+    text: "Tasneemul earned the Bronze Standard of The Duke of Edinburgh's International Award (2024), was Volunteer Lead at the inauguration of the BSRM School of Engineering at BRAC University, was Editor-in-Chief of Tigers Cricket, a digital sports desk (2020–2022), represented Sudan (WHO) and Uganda (UNICEF) as a delegate at International MUN (2021), and was a School Ambassador for Pen Science (2020–2021). Training and certificates include the BRAC University Club Leadership Bootcamp (2026), Basics of Computer Vision for Robotics from LASSET (2024), UAVBUZZ: Practical Approach to Building UAV from the IEEE Aerospace and Electronic Systems Society (2023), Google's Introduction to Generative AI and Introduction to Responsible AI (2025), and Speak Bold from the BRAC University Communication and Language Club (2024)."
   },
   {
     id: "skills",
