@@ -1352,6 +1352,20 @@ details.m-collapse > summary::-webkit-details-marker{ display:none; }
 }
 .pf-play svg{ width:13px; height:13px; fill:currentColor; }
 .pf-video:focus-visible{ outline:2px solid var(--cyan); outline-offset:3px; }
+/* Payra: simulation video and the vertical real-flight Short, same height */
+.pf-duo{ display:grid; grid-template-columns:minmax(0,2.131fr) minmax(96px,.5625fr); gap:12px; }
+.pf-duo > .pf-video img, .pf-duo > .pf-frame{ width:100%; height:100%; object-fit:cover; }
+.pf-short .pf-play{ left:6px; right:auto; bottom:6px; padding:6px 8px; font-size:10.5px; white-space:nowrap; gap:6px; }
+@media (max-width:640px){
+  .pf-duo{ grid-template-columns:1fr; gap:8px; }
+  .pf-duo > .pf-short img{ aspect-ratio:16/7; object-position:50% 28%; }
+}
+.yt-dialog{ padding:0; border:1px solid var(--glass-border); border-radius:var(--radius-md); background:#000; overflow:visible; }
+.yt-dialog::backdrop{ background:rgba(2,6,12,.82); backdrop-filter:blur(4px); }
+.yt-dialog iframe{ display:block; height:min(82vh,760px); aspect-ratio:9/16; max-width:92vw; border:0; border-radius:var(--radius-md); }
+.yt-close{ position:absolute; top:-14px; right:-14px; width:34px; height:34px; border-radius:50%; border:1px solid var(--glass-border); background:var(--bg, #05080d); color:var(--text); font-size:16px; cursor:pointer; }
+.yt-close:hover{ border-color:var(--cyan); color:var(--cyan); }
+
 .pf-shots{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:12px; }
 .pf-shots-2{ grid-template-columns:repeat(2,1fr); }
 .pf-shots-1{ grid-template-columns:1fr; }
