@@ -91,10 +91,16 @@ window.KNOWLEDGE_BASE = [
     text: "For EEE413 (Digital System Design, Summer 2026), Tasneemul built a VHDL controller for an 8-word by 8-bit asynchronous SRAM. A four-state Moore machine (idle, read, write, done) sequences the active-low chip, output and write enables, holds the address and data steady, and drives the shared data bus only while writing; a read wins if both requests arrive together. A self-checking testbench passed 10 of 10 tests. Xilinx ISE 14.7 synthesised it for an Artix-7 with 15 registers and 14 LUTs and an estimated Fmax of about 655 MHz before place and route. Code: https://github.com/Th12mugdho/VHDL-SRAM-Controller"
   },
   {
+    id: "bdsl",
+    category: "Machine Learning",
+    keywords: ["sign language", "bengali sign language", "bdsl", "ku-bdsl", "cnn", "squeeze-and-excitation", "se block", "swin", "transformer", "shap", "tflite", "tensorflow", "keras", "data leakage", "computer vision"],
+    text: "Tasneemul re-implemented, in TensorFlow/Keras, the CNN with Squeeze-and-Excitation blocks from the 2024 Sensors paper Bengali-Sign (Raihan et al.). It recognises the 30 static hand signs of the Bengali Sign Language alphabet from one 36 by 36 photo, trained on the KU-BdSL dataset (1,500 photos, 50 per sign) with 10x augmentation. It has about 5.8 million parameters. It reached 100% validation accuracy (the paper reports 99.86%) and a pretrained Swin Transformer baseline reached 99.67%. Because two very different models both score near-perfect, Tasneemul argues the test is flawed: augmenting before splitting puts near-copies of each photo in both training and validation. The project adds a leak-free evaluation mode that splits first, SHAP explanations and TensorFlow Lite export for phones. Code: https://github.com/Th12mugdho/Bengali-Sign-Language-Recognition"
+  },
+  {
     id: "github",
     category: "GitHub",
     keywords: ["github", "repositories", "code", "repo", "source"],
-    text: "Tasneemul's code is on GitHub at https://github.com/Th12mugdho, including the Payra simulation, the ESP32 trainer kit, MechaHex, human detection, the music genre model, the churn analysis, the SystemVerilog alarm clock and the VHDL SRAM controller."
+    text: "Tasneemul's code is on GitHub at https://github.com/Th12mugdho, including the Payra simulation, the ESP32 trainer kit, MechaHex, human detection, the music genre model, the churn analysis, the Bengali sign language model, the SystemVerilog alarm clock and the VHDL SRAM controller."
   },
   {
     id: "filters",

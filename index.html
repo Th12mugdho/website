@@ -42,8 +42,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css?v=20261212e">
-  <script src="vt.js?v=20261212e"></script>
+  <link rel="stylesheet" href="style.css?v=20261213a">
+  <script src="vt.js?v=20261213a"></script>
 </head>
 <body>
 
@@ -670,6 +670,44 @@
             <a class="case-link mono js-stop-propagation" href="https://github.com/Th12mugdho/telco-churn-prediction-analysis" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>
+        <article class="glass project-card project-featured project-clickable" tabindex="0" role="button" data-detail
+            data-skills="ml python cv" data-short="Bengali sign language model"
+            data-modal-img="images/bdsl-confusion.webp"
+            data-link="https://github.com/Th12mugdho/Bengali-Sign-Language-Recognition" data-link-label="View on GitHub ↗"
+            data-title="Bengali Sign Language Recognition"
+            data-tag="Computer vision"
+            data-role="Independent re-implementation, in TensorFlow/Keras, of a CNN proposed in a 2024 Sensors paper (Raihan et al.)."
+            data-problem="Recognise the 30 static hand signs of the Bengali Sign Language alphabet from one photo. Published models on the KU-BdSL dataset report close to 100% accuracy, and the question was whether that number holds up."
+            data-approach="A small CNN (three convolution layers, each followed by a Squeeze-and-Excitation block that reweights its channels) reads 36 × 36 images. The 1,500 photos are augmented 10× with brightness, colour shift and motion blur. A pretrained Swin Transformer serves as a baseline. Two evaluation modes are included: the paper's, which augments before splitting, and a clean one that splits first. SHAP maps show which pixels drive each prediction, and the model exports to TensorFlow Lite for phones."
+            data-outcome="The CNN reached 100% validation accuracy (the paper reports 99.86%), and the Swin baseline 99.67%. Two very different models scoring near-perfect points to the test, not the models: augmenting before splitting puts near-copies of each photo in both training and validation. The clean mode removes that leak; cross-subject testing is the next step.">
+          <div class="pf-media">
+            <figure class="pf-map">
+              <img class="pf-photo" src="images/bdsl-confusion.webp" width="1000" height="1000" loading="lazy" alt="Confusion matrix for 30 sign classes, with every prediction on the diagonal" draggable="false">
+              <figcaption class="mono">Validation results for all 30 signs. Every prediction falls on the diagonal.</figcaption>
+            </figure>
+            <figure class="pf-bars">
+              <figcaption class="mono">Validation accuracy, %</figcaption>
+              <ul>
+                <li><span>CNN + SE (mine)</span><i style="--w:100%"></i><b>100</b></li>
+                <li><span>CNN + SE (paper)</span><i style="--w:99.86%"></i><b>99.9</b></li>
+                <li><span>Swin-T baseline</span><i style="--w:99.67%"></i><b>99.7</b></li>
+              </ul>
+            </figure>
+          </div>
+          <div class="pf-body">
+            <span class="tag">Computer vision</span>
+            <h3>Bengali Sign Language Recognition</h3>
+            <p>A small CNN with Squeeze-and-Excitation attention that reads the 30 hand signs of the Bengali Sign Language alphabet from a single photo. I rebuilt it from a 2024 paper.</p>
+            <p>It scored 100%, and so did a completely different transformer. That is a sign the test is too easy, so I added a leak-free way to evaluate it.</p>
+            <dl class="spec">
+              <div><dt>Model</dt><dd>CNN + Squeeze-and-Excitation · 5.8 M parameters</dd></div>
+              <div><dt>Data</dt><dd>KU-BdSL · 1,500 photos · 30 signs</dd></div>
+              <div><dt>Extras</dt><dd>SHAP maps · TensorFlow Lite · Swin-T baseline</dd></div>
+              <div><dt>Status</dt><dd><i class="led led-field"></i>Trained and evaluated, 2026</dd></div>
+            </dl>
+            <a class="case-link mono js-stop-propagation" href="https://github.com/Th12mugdho/Bengali-Sign-Language-Recognition" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
       </div>
 
       <p class="more-repos mono reveal"><a href="https://github.com/Th12mugdho?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub ↗</a></p>
@@ -1162,12 +1200,12 @@
 
 <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
-<script src="video.js?v=20261212e"></script>
-<script src="plotter.js?v=20261212e"></script>
-<script src="mission.js?v=20261212e"></script>
-<script src="knowledge.js?v=20261212e"></script>
-<script src="rag.js?v=20261212e"></script>
-<script src="script.js?v=20261212e"></script>
+<script src="video.js?v=20261213a"></script>
+<script src="plotter.js?v=20261213a"></script>
+<script src="mission.js?v=20261213a"></script>
+<script src="knowledge.js?v=20261213a"></script>
+<script src="rag.js?v=20261213a"></script>
+<script src="script.js?v=20261213a"></script>
 
 </body>
 </html>
